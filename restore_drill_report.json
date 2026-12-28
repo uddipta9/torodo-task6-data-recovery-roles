@@ -1,0 +1,15 @@
+{
+  "completed_at": "2026-12-29T01:19:55+05:30",
+  "disposable_database": true,
+  "bookings_before_loss": {
+    "member": 1,
+    "waiting": 0
+  },
+  "bookings_after_restore": {
+    "member": 1,
+    "waiting": 0
+  },
+  "elapsed_seconds": 0.097,
+  "elapsed_minutes": 0.0016,
+  "result": "PASS"
+}

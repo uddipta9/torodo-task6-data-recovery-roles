@@ -1,0 +1,62 @@
+[
+  {
+    "id": "KB1",
+    "name": "Cricket beginners",
+    "venue": "Vijay Nagar",
+    "days": ["Mon", "Wed", "Fri"],
+    "starts": "06:30",
+    "ends": "07:30",
+    "places": 12,
+    "monthly_fee_inr": 1800
+  },
+  {
+    "id": "KB2",
+    "name": "Cricket beginners",
+    "venue": "Vijay Nagar",
+    "days": ["Mon", "Wed", "Fri"],
+    "starts": "17:00",
+    "ends": "18:00",
+    "places": 10,
+    "monthly_fee_inr": 1800
+  },
+  {
+    "id": "KB3",
+    "name": "Cricket seniors",
+    "venue": "Rau",
+    "days": ["Tue", "Thu"],
+    "starts": "17:30",
+    "ends": "19:00",
+    "places": 8,
+    "monthly_fee_inr": 2200
+  },
+  {
+    "id": "KB4",
+    "name": "Football juniors",
+    "venue": "Rau",
+    "days": ["Mon", "Wed"],
+    "starts": "17:30",
+    "ends": "18:30",
+    "places": 10,
+    "monthly_fee_inr": 1600
+  },
+  {
+    "id": "KB5",
+    "name": "Football evening",
+    "venue": "Palasia",
+    "days": ["Fri", "Sat"],
+    "starts": "19:00",
+    "ends": "20:00",
+    "places": 8,
+    "monthly_fee_inr": 1700
+  },
+  {
+    "id": "KB6",
+    "name": "Weekend cricket",
+    "venue": "Rau",
+    "days": ["Sat", "Sun"],
+    "starts": "07:00",
+    "ends": "08:30",
+    "places": 14,
+    "monthly_fee_inr": 1500
+  }
+]

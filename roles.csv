@@ -1,0 +1,11 @@
+action,visitor,customer,desk,venue_manager,owner
+See free slots,yes,yes,yes,yes,yes
+Book a slot,no,own,any,own venue,any
+Cancel a booking,no,"own, until 6 hours before","any, with a reason","own venue, with a reason","any, with a reason"
+See full phone numbers,no,own,today only,own venue,any
+Change a price,no,no,no,"own venue, up to 15% lower",any
+Delete a booking for ever,no,no,no,no,no
+Export a month of bookings,no,no,no,own venue,any
+See the activity log,no,no,no,own venue,any
+Add or remove staff,no,no,no,no,yes
+Restore a backup,no,no,no,no,with a second person
